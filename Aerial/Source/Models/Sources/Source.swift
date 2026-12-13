@@ -58,21 +58,28 @@ struct Source: Codable {
         VideoList.instance.reloadSources()
     }
 
+    var isBundledCatalogue: Bool { manifestUrl == "bundle://tvos27" }
+
+    private var entriesURL: URL? {
+        if isBundledCatalogue {
+            return Bundle(for: PanelWindowController.self).url(forResource: "tvos27", withExtension: "json")
+        }
+        return URL(fileURLWithPath: Cache.supportPath.appending("/" + name + "/entries.json"))
+    }
+
     // Is the source already cached or not ?
     func isCached() -> Bool {
-        let fileManager = FileManager.default
-        return fileManager.fileExists(atPath: Cache.supportPath.appending("/" + name + "/entries.json"))
+        guard let url = entriesURL else { return false }
+        return FileManager.default.fileExists(atPath: url.path)
     }
 
     func lastUpdated() -> String {
-        if isCached() {
+        if let url = entriesURL, isCached() {
             var date: Date?
             if !isCachable && type == .local {
-                date = (try? FileManager.default.attributesOfItem(atPath:
-                Cache.supportPath.appending("/" + name + "/entries.json")))?[.modificationDate] as? Date
+                date = (try? FileManager.default.attributesOfItem(atPath: url.path))?[.modificationDate] as? Date
             } else {
-                date = (try? FileManager.default.attributesOfItem(atPath:
-                Cache.supportPath.appending("/" + name + "/entries.json")))?[.creationDate] as? Date
+                date = (try? FileManager.default.attributesOfItem(atPath: url.path))?[.creationDate] as? Date
             }
 
             if date != nil {
@@ -89,9 +96,8 @@ struct Source: Codable {
     // Read local entries.json and return the video assets as an array
     // This is used to update in place the entries.json at startup when updating local sources
     func getUnprocessedAssets() -> [VideoAsset] {
-        if isCached() {
+        if let cacheFileUrl = entriesURL, isCached() {
             do {
-                let cacheFileUrl = URL(fileURLWithPath: Cache.supportPath.appending("/" + name + "/entries.json"))
                 let jsondata = try Data(contentsOf: cacheFileUrl)
 
                 if let videoManifest = try? newJSONDecoder().decode(VideoManifest.self, from: jsondata) {
@@ -111,9 +117,8 @@ struct Source: Codable {
     }
     
     func getUnprocessedVideos() -> [AerialVideo] {
-        if isCached() {
+        if let cacheFileUrl = entriesURL, isCached() {
             do {
-                let cacheFileUrl = URL(fileURLWithPath: Cache.supportPath.appending("/" + name + "/entries.json"))
                 let jsondata = try Data(contentsOf: cacheFileUrl)
 
                 return readVideoManifest(jsondata)
@@ -128,9 +133,8 @@ struct Source: Codable {
     }
 
     func getVideos() -> [AerialVideo] {
-        if isCached() {
+        if let cacheFileUrl = entriesURL, isCached() {
             do {
-                let cacheFileUrl = URL(fileURLWithPath: Cache.supportPath.appending("/" + name + "/entries.json"))
                 let jsondata = try Data(contentsOf: cacheFileUrl)
 
                 if name == "tvOS 10" {

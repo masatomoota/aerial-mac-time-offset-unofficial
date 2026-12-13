@@ -83,3 +83,11 @@ This fork remains under the [MIT License](./LICENSE).
 
 Per MIT terms, original copyright and license notices are retained.
 See [FORK_NOTICE.md](./FORK_NOTICE.md) for attribution and fork policy.
+
+
+## tvOS 27
+
+Enable **tvOS 27** in Sources for 25 US and India clips and 16 Peru clips.
+This bundled supplement uses Apple TVIdleScreen metadata from 2026-12-13.
+Videos download from Apple. Peru requires HEVC. Assets already in the macOS
+catalogue gain the additional formats under the same ID.
