@@ -304,7 +304,9 @@
 		0361B9AB23D73D4500B6252D /* PrefsTime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0361B9AA23D73D4500B6252D /* PrefsTime.swift */; };
 		0361B9AC23D73D4500B6252D /* PrefsTime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0361B9AA23D73D4500B6252D /* PrefsTime.swift */; };
 		0369985D2196103300E359D3 /* missingvideos.json in Resources */ = {isa = PBXBuildFile; fileRef = 0369985C2196103300E359D3 /* missingvideos.json */; };
+		A27E1A150000000000000000 /* tvos27.json in Resources */ = {isa = PBXBuildFile; fileRef = A27E1A150000000000000001 /* tvos27.json */; };
 		0369985E2196129C00E359D3 /* missingvideos.json in Resources */ = {isa = PBXBuildFile; fileRef = 0369985C2196103300E359D3 /* missingvideos.json */; };
+		A27E1A150000000000000002 /* tvos27.json in Resources */ = {isa = PBXBuildFile; fileRef = A27E1A150000000000000001 /* tvos27.json */; };
 		036A57D523F30DD00009DC02 /* DownloadIndicatorLayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 036A57D423F30DD00009DC02 /* DownloadIndicatorLayer.swift */; };
 		036A57D623F30F490009DC02 /* DownloadIndicatorLayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 036A57D423F30DD00009DC02 /* DownloadIndicatorLayer.swift */; };
 		036A57D823F470940009DC02 /* InfoCountdownView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 036A57D723F470940009DC02 /* InfoCountdownView.swift */; };
@@ -461,6 +463,7 @@
 		0396D58E24B8B7ED00CC021B /* thumbnail.png in Resources */ = {isa = PBXBuildFile; fileRef = 0395835221807D1F008E8F9C /* thumbnail.png */; };
 		0396D59224B8B7ED00CC021B /* screen1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 03D1E78F22848F7F00D10CF7 /* screen1.jpg */; };
 		0396D59D24B8B7ED00CC021B /* missingvideos.json in Resources */ = {isa = PBXBuildFile; fileRef = 0369985C2196103300E359D3 /* missingvideos.json */; };
+		A27E1A150000000000000003 /* tvos27.json in Resources */ = {isa = PBXBuildFile; fileRef = A27E1A150000000000000001 /* tvos27.json */; };
 		0396D5A824B8B7ED00CC021B /* CustomVideos.xib in Resources */ = {isa = PBXBuildFile; fileRef = 0313F9E522942AA500B074BB /* CustomVideos.xib */; };
 		0396D5AB24B8B7ED00CC021B /* purple_retina.png in Resources */ = {isa = PBXBuildFile; fileRef = 03A42A9B2449F601003B3012 /* purple_retina.png */; };
 		03977EF1250E6918008FBAFD /* sv.json in Resources */ = {isa = PBXBuildFile; fileRef = 03977EE2250E6917008FBAFD /* sv.json */; };
@@ -1018,6 +1021,7 @@
 		0361B9A723D732A300B6252D /* PrefsDisplays.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrefsDisplays.swift; sourceTree = "<group>"; };
 		0361B9AA23D73D4500B6252D /* PrefsTime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrefsTime.swift; sourceTree = "<group>"; };
 		0369985C2196103300E359D3 /* missingvideos.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = missingvideos.json; sourceTree = "<group>"; };
+		A27E1A150000000000000001 /* tvos27.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = tvos27.json; sourceTree = "<group>"; };
 		036A57D423F30DD00009DC02 /* DownloadIndicatorLayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadIndicatorLayer.swift; sourceTree = "<group>"; };
 		036A57D723F470940009DC02 /* InfoCountdownView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfoCountdownView.swift; sourceTree = "<group>"; };
 		036A57DA23F5820A0009DC02 /* CountdownLayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountdownLayer.swift; sourceTree = "<group>"; };
@@ -1345,6 +1349,7 @@
 				03977EEE250E6918008FBAFD /* zh_CN.json */,
 				03977EE5250E6917008FBAFD /* zh_TW.json */,
 				0369985C2196103300E359D3 /* missingvideos.json */,
+				A27E1A150000000000000001 /* tvos27.json */,
 			);
 			path = Community;
 			sourceTree = "<group>";
@@ -2131,6 +2136,7 @@
 				03BDBEA624C467EC00BBD5E9 /* BrightnessViewController.xib in Resources */,
 				03AA7AC124C84C6400A47970 /* wind.pdf in Resources */,
 				0396D59D24B8B7ED00CC021B /* missingvideos.json in Resources */,
+				A27E1A150000000000000003 /* tvos27.json in Resources */,
 				034DEE3224BF1BC700A2D3CD /* PanelWindowController.xib in Resources */,
 				03AA7AAC24C84C6300A47970 /* tornado.pdf in Resources */,
 				0300B7F324D1B536006132E5 /* gear.pdf in Resources */,
@@ -2204,6 +2210,7 @@
 				03977F1A250E6918008FBAFD /* ar.json in Resources */,
 				03AA7A7124C84C6300A47970 /* wrench.pdf in Resources */,
 				0369985E2196129C00E359D3 /* missingvideos.json in Resources */,
+				A27E1A150000000000000002 /* tvos27.json in Resources */,
 				0300B83024D1B536006132E5 /* tv.pdf in Resources */,
 				03AA7A9824C84C6300A47970 /* smoke.pdf in Resources */,
 				0300B84E24D1FD24006132E5 /* FirstSetupWindowController.xib in Resources */,
@@ -2446,6 +2453,7 @@
 				03BDBEA524C467EC00BBD5E9 /* BrightnessViewController.xib in Resources */,
 				03AA7AC024C84C6400A47970 /* wind.pdf in Resources */,
 				0369985D2196103300E359D3 /* missingvideos.json in Resources */,
+				A27E1A150000000000000000 /* tvos27.json in Resources */,
 				034DEE3124BF1BC700A2D3CD /* PanelWindowController.xib in Resources */,
 				03AA7AAB24C84C6300A47970 /* tornado.pdf in Resources */,
 				0300B7F224D1B536006132E5 /* gear.pdf in Resources */,

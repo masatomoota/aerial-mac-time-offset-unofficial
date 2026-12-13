@@ -288,6 +288,10 @@ class VideoList {
     }
 
     func downloadSource(source: Source) {
+        if source.isBundledCatalogue {
+            refreshVideoList()
+            return
+        }
         let downloadManager = DownloadManager()
 
         let completion = BlockOperation {
@@ -319,7 +323,7 @@ class VideoList {
         // Let's check our sources first
         for source in SourceList.list {
             // But only the enabled ones
-            if source.isEnabled() {
+            if source.isEnabled() && !source.isBundledCatalogue {
                 // We may need to download it
                 if !source.isCached() {
                     debugLog("\(source.name) is not cached, downloading...")

@@ -91,7 +91,18 @@ struct SourceList {
                         license: "",
                         more: "")*/
 
-    static var list: [Source] = [macOS26, tvOS16, tvOS13] + foundSources
+    // Supplemental assets only. Existing sources are loaded first so macOS
+    // keeps its high-frame-rate variants when IDs overlap.
+    static let tvOS27 = Source(name: "tvOS 27",
+                        description: "Additional Apple TV landscapes including India and Peru",
+                        manifestUrl: "bundle://tvos27",
+                        type: .tvOS12,
+                        scenes: [.nature],
+                        isCachable: true,
+                        license: "",
+                        more: "")
+
+    static var list: [Source] = [macOS26, tvOS16, tvOS13, tvOS27] + foundSources
     // static var list: [Source] = foundSources
 
     // This is where the magic happens
