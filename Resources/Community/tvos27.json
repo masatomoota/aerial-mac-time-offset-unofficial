@@ -393,6 +393,36 @@
       "url-4K-SDR": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_TresCanonesReserve_SDR_UHD_3840x2160_HEVC.mov",
       "url-4K-HDR": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_TresCanonesReserve_HDR_UHD_3840x2160_HEVC_v2.mov",
       "title": "Peru TresCanonesReserve"
+    },
+    {
+      "id": "F50639F6-A6E2-429F-A304-8192AB7B8199",
+      "accessibilityLabel": "Ted Lasso",
+      "url-1080-SDR": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/TedLasso_NelsonRoad_Stadium_v090_SDR_HD_1920x1080_HEVC.mov",
+      "url-1080-HDR": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/TedLasso_NelsonRoad_Stadium_v090_HDR_HD_1920x1080_HEVC_narrow_v2.mov",
+      "url-4K-SDR": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/TedLasso_NelsonRoad_Stadium_v090_SDR_UHD_3840x2160_HEVC.mov",
+      "url-4K-HDR": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/TedLasso_NelsonRoad_Stadium_v090_HDR_UHD_3840x2160_HEVC_narrow_v2.mov",
+      "scene": "tv_movies",
+      "title": "Stadium"
+    },
+    {
+      "id": "20BF1226-C110-4F7A-A493-CE2DCF2B8F18",
+      "accessibilityLabel": "Foundation",
+      "url-1080-SDR": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/Foundation_Synnax_v02_SDR_HD_1920x1080_HEVC_v2.mov",
+      "url-1080-HDR": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/Foundation_Synnax_v02_HDR_HD_1920x1080_HEVC.mov",
+      "url-4K-SDR": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/Foundation_Synnax_v02_SDR_UHD_3840x2160_HEVC_v2.mov",
+      "url-4K-HDR": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/Foundation_Synnax_v02_HDR_UHD_3840x2160_HEVC.mov",
+      "scene": "tv_movies",
+      "title": "Synnax"
+    },
+    {
+      "id": "848AEBDB-9138-4B0E-B9F0-9AA6C0F96FA8",
+      "accessibilityLabel": "Prehistoric Planet: Ice Age",
+      "url-1080-SDR": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/PHPIceAge_Mammoths_v01_SDR_HD_1920x1080_HEVC.mov",
+      "url-1080-HDR": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/PHPIceAge_Mammoths_v01_HDR_HD_1920x1080_HEVC.mov",
+      "url-4K-SDR": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/PHPIceAge_Mammoths_v01_SDR_UHD_3840x2160_HEVC.mov",
+      "url-4K-HDR": "https://sylvan.apple.com/itunes-assets/Aerials221/v4/3d/c1/6b/3dc16b90-17b5-1121-74e6-cf62dae01fa7/PHPIceAge_Mammoths_v01_HDR_UHD_3840x2160_HEVC.mov",
+      "scene": "tv_movies",
+      "title": "Mammoths"
     }
   ]
 }

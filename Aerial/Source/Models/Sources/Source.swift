@@ -17,6 +17,7 @@ enum SourceType: Int, Codable {
 
 enum SourceScene: String, Codable {
     case nature = "Nature", city = "City", space = "Space", sea = "Sea", beach = "Beach", countryside = "Countryside"
+    case tvMovies = "TV & Movies"
 }
 
 // swiftlint:disable:next type_body_length

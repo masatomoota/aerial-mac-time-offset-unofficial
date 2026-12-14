@@ -136,6 +136,8 @@ final class AerialVideo: CustomStringConvertible, Equatable {
             self.scene = .city
         case "countryside":
             self.scene = .countryside
+        case "tv_movies", "tv & movies":
+            self.scene = .tvMovies
         case "beach":
             self.scene = .beach
         default:
