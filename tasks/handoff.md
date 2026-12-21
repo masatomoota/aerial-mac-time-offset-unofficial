@@ -1,3 +1,11 @@
+## 2026-12-14　Apple Aerial / tvOS 27.3
+
+- Sources の tvOS 27 の差分を 44 本に更新。Scene の TV & Movies で新作 3 本を絞り込める。HEVC の 1080p／4K、SDR／HDR を収録したメタデータのみを同梱する。
+- Apple Silicon 上で Xcode の Release ビルド成功。署名を無効化し、ビルド時だけ MACOSX_DEPLOYMENT_TARGET=12.0 を指定した。プロジェクトの既定値は変更していない。生成した Aerial.saver 内の tvos27.json も照合した。
+- 対象 Mac ではこのネイティブ版の既存導入を確認できず、インストールや実画面の再生試験は未実施。今後 Apple がジャンルを追加したら同梱一覧と SourceScene を更新する。
+
+---
+
 # Handoff — Raspberry Pi Aerial Digital Signage
 
 ## Session 5 (2026-07-19): Windows-parity display fixes + plist import

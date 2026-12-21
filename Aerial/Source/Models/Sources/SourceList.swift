@@ -94,10 +94,10 @@ struct SourceList {
     // Supplemental assets only. Existing sources are loaded first so macOS
     // keeps its high-frame-rate variants when IDs overlap.
     static let tvOS27 = Source(name: "tvOS 27",
-                        description: "Additional Apple TV landscapes including India and Peru",
+                        description: "Apple TV landscapes and TV & Movies",
                         manifestUrl: "bundle://tvos27",
                         type: .tvOS12,
-                        scenes: [.nature],
+                        scenes: [.nature, .tvMovies],
                         isCachable: true,
                         license: "",
                         more: "")
@@ -524,6 +524,8 @@ struct SourceList {
                 output.append(.city)
             case "beach":
                 output.append(.beach)
+            case "tv_movies", "TV & Movies":
+                output.append(.tvMovies)
             case "countryside":
                 output.append(.countryside)
             default:

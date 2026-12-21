@@ -618,6 +618,8 @@ class VideosViewController: NSViewController {
         }
 
         switch tvideo.scene {
+        case .tvMovies:
+            sceneTypeImageView.image = Aerial.helper.getSymbol("film")
         case .nature:
             sceneTypeImageView.image = Aerial.helper.getSymbol("leaf")
         case .beach:

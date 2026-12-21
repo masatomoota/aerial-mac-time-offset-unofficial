@@ -88,6 +88,8 @@ See [FORK_NOTICE.md](./FORK_NOTICE.md) for attribution and fork policy.
 ## tvOS 27
 
 Enable **tvOS 27** in Sources for 25 US and India clips and 16 Peru clips.
-This bundled supplement uses Apple TVIdleScreen metadata from 2026-12-13.
+This bundled supplement uses Apple TVIdleScreen metadata from 2026-12-14.
 Videos download from Apple. Peru requires HEVC. Assets already in the macOS
 catalogue gain the additional formats under the same ID.
+
+Enable tvOS 27 and filter by Scene → TV & Movies to see the three HEVC titles in tvOS 27.3.
